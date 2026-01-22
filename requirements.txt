@@ -1,0 +1,33 @@
+# Contact Book Application Requirements
+
+# ============================================
+# CORE REQUIREMENTS (Built-in Python modules)
+# ============================================
+# - tkinter (GUI framework)
+# - json (data persistence)
+# - re (regex validation)
+# - os (file operations)
+# - datetime (timestamps)
+# - typing (type hints)
+# - csv (import/export)
+
+# ============================================
+# MINIMUM PYTHON VERSION
+# ============================================
+# Python 3.7 or higher required
+
+# ============================================
+# SYSTEM REQUIREMENTS
+# ============================================
+# GUI Version requires tkinter:
+# - Windows: Included with Python
+# - macOS: Included with Python
+# - Linux: Install with package manager
+#   Ubuntu/Debian: sudo apt-get install python3-tk
+#   Fedora/RHEL: sudo yum install python3-tkinter
+
+# ============================================
+# NOTES
+# ============================================
+# No external dependencies required
+# All features work with Python standard library only
